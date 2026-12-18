@@ -98,7 +98,7 @@ Hermes One Desktop. Працуй па кроках, нічога не выдал
   https://github.com/yurashet/hermes-belarusian/releases/download/v0.8.0-be.1/app.asar
   https://github.com/yurashet/hermes-belarusian/releases/download/v0.8.0-be.1/install-be.ps1
 - Правер SHA256 файла app.asar (Get-FileHash -Algorithm SHA256). Чакаецца:
-  3235a9c7b23735323b3fafa8530075624619c03a1dc270a336a7b240b7b6fdfc
+  5a46c0d2883c67eabcacaba986c4c9753d8d2cecab75fb2d7399114c3cf9f8bc
   Калі не супала — спыніся, нічога не запускай і дай спасылку на ручную ўсталёўку.
 
 КРОК 4. Ствары побач файл run-be.cmd з такім змесцівам:

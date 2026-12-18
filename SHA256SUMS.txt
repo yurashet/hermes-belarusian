@@ -1,1 +1,1 @@
-3235a9c7b23735323b3fafa8530075624619c03a1dc270a336a7b240b7b6fdfc *work/hermes-belarusian/app.asar
+5a46c0d2883c67eabcacaba986c4c9753d8d2cecab75fb2d7399114c3cf9f8bc *work/hermes-belarusian/app.asar
