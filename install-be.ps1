@@ -13,7 +13,7 @@ $resources = $candidates |
   Where-Object { Test-Path (Join-Path $_ "app.asar") } |
   Select-Object -First 1
 if (-not $resources) {
-  Write-Error "Не знойдзены Hermes One Desktop. Спачатку ўсталюйце версію 0.7.9."
+  Write-Error "Не знойдзены Hermes One Desktop. Спачатку ўсталюйце версію 0.8.0."
   exit 1
 }
 
@@ -23,9 +23,9 @@ $ver = ""
 if (Test-Path $exe) {
   $ver = (Get-Item $exe).VersionInfo.FileVersion
 }
-if ($ver -and -not $ver.StartsWith("0.7.9")) {
-  Write-Error ("Патч прызначаны для версіі 0.7.9, а ўсталявана " + $ver +
-    ". Абнавіцеся да 0.7.9 або збярыце з зыходнікаў: https://github.com/yurashet/hermes-belarusian")
+if ($ver -and -not $ver.StartsWith("0.8.0")) {
+  Write-Error ("Патч прызначаны для версіі 0.8.0, а ўсталявана " + $ver +
+    ". Абнавіцеся да 0.8.0 або збярыце з зыходнікаў: https://github.com/yurashet/hermes-belarusian")
   exit 1
 }
 

@@ -4,9 +4,14 @@
 
 Неафіцыйная беларуская лакалізацыя **Hermes One Desktop**
 ([fathah/hermes-desktop](https://github.com/fathah/hermes-desktop), MIT):
-24 прасторы імёнаў, каля 1 800 радкоў інтэрфэйсу, а таксама радкі, якія не ішлі
+24 прасторы імёнаў, **2063** радкі інтэрфэйсу, а таксама радкі, якія не ішлі
 праз i18n — карткі інструментаў і платформ, слаш-каманды, загалоўкі катэгорый,
 натыўныя меню, дыялогі ўсталёўшчыка і шлюза, падпісы рэестра.
+
+Пераклад 0.7.9 быў прыняты ў upstream ([PR #1104](https://github.com/fathah/hermes-desktop/pull/1104),
+увайшоў у 0.8.0). Для **0.8.0** даперакладзены ўсе новыя радкі (World,
+Уваходныя, плагіны агента, MCP-станы, аўтааднаўленне субагентаў) і праведзена
+вычытка ўсяго лакаля.
 
 - **Pull Request ва upstream:** https://github.com/fathah/hermes-desktop/pull/1104
 - **Код лакаля:** https://github.com/yurashet/hermes-desktop/tree/feat/belarusian-locale
@@ -19,9 +24,9 @@
 
 ## Як паставіць
 
-### Варыянт 1. Гатовы патч для ўсталяванай Hermes One Desktop 0.7.9 (хутка)
+### Варыянт 1. Гатовы патч для ўсталяванай Hermes One Desktop 0.8.0 (хутка)
 
-1. Усталюйце **Hermes One Desktop 0.7.9** —
+1. Усталюйце **Hermes One Desktop 0.8.0** —
    [releases upstream](https://github.com/fathah/hermes-desktop/releases).
 2. Спампуйце з раздзела **Releases** гэтага рэпазіторыя два файлы:
    `app.asar` (каля 215 МБ) і `install-be.ps1`.
@@ -31,7 +36,7 @@
    powershell -ExecutionPolicy Bypass -File .\install-be.ps1
    ```
 
-   Скрыпт праверыць версію (патрэбна 0.7.9), пачакае, пакуль вы цалкам
+   Скрыпт праверыць версію (патрэбна 0.8.0), пачакае, пакуль вы цалкам
    закрыеце Hermes One, зробіць рэзервовыя копіі `app.asar.backup` і
    `desktop.json.backup`, падменіць архіў, паставіць `locale: be` і
    запусціць праграму зноў — ужо па-беларуску.
@@ -47,7 +52,7 @@
    > «Разблакаваць»).
 4. Пасля перазапуску праверце: **Налады → Мова → Беларуская**.
 
-> Патч прызначаны толькі для версіі **0.7.9**. Пасля абнаўлення праграмы
+> Патч прызначаны толькі для версіі **0.8.0**. Пасля абнаўлення праграмы
 > мову трэба паўтарыць або паставіць з зыходнікаў (варыянт 2).
 
 ### Варыянт 2. З зыходнікаў (для любой версіі)
@@ -79,21 +84,21 @@ Hermes One Desktop. Працуй па кроках, нічога не выдал
 - Прачытай версію: (Get-Item $exe).VersionInfo.FileVersion
 
 КРОК 2. Правер версію.
-- Калі версія НЕ пачынаецца з "0.7.9": нічога не спампоўвай і не мяняй. Скажы:
-  «Гатовы патч падтрымлівае толькі 0.7.9. Абнавіцеся да 0.7.9:
-   https://github.com/fathah/hermes-desktop/releases/tag/v0.7.9
+- Калі версія НЕ пачынаецца з "0.8.0": нічога не спампоўвай і не мяняй. Скажы:
+  «Гатовы патч падтрымлівае толькі 0.8.0. Абнавіцеся да 0.8.0:
+   https://github.com/fathah/hermes-desktop/releases/tag/v0.8.0
    і запусціце гэты промт зноў. Або зборка з зыходнікаў:
    https://github.com/yurashet/hermes-belarusian»
   Спыніся.
-- Калі версія 0.7.9 — працягвай.
+- Калі версія 0.8.0 — працягвай.
 
 КРОК 3. Падрыхтуй файлы.
 - Ствары папку %USERPROFILE%\Downloads\hermes-be.
 - Спампуй туды (curl.exe або Invoke-WebRequest):
-  https://github.com/yurashet/hermes-belarusian/releases/download/v0.7.9-be.1/app.asar
-  https://github.com/yurashet/hermes-belarusian/releases/download/v0.7.9-be.1/install-be.ps1
+  https://github.com/yurashet/hermes-belarusian/releases/download/v0.8.0-be.1/app.asar
+  https://github.com/yurashet/hermes-belarusian/releases/download/v0.8.0-be.1/install-be.ps1
 - Правер SHA256 файла app.asar (Get-FileHash -Algorithm SHA256). Чакаецца:
-  b9084b4362feaced9df41c9bcb414d8c76087796734a4de39688d816f44d8371
+  3235a9c7b23735323b3fafa8530075624619c03a1dc270a336a7b240b7b6fdfc
   Калі не супала — спыніся, нічога не запускай і дай спасылку на ручную ўсталёўку.
 
 КРОК 4. Ствары побач файл run-be.cmd з такім змесцівам:
@@ -133,6 +138,8 @@ if (Test-Path "$env:LOCALAPPDATA\hermes\desktop.json.backup") {
 - Радкі па-за i18n: карткі і апісанні інструментаў і платформ, слаш-каманды і
   загалоўкі катэгорый, натыўнае і кантэкстнае меню, дыялогі ўсталёўшчыка,
   аднаўлення з рэзервовай копіі і запыту пароля, падпісы рэестра.
+- 0.8.0: **World** (карта, агенты, сувязі), **Уваходныя** (вынікі раскладаў),
+  **плагіны агента** і станы MCP, аўтааднаўленне субагентаў, «Аднавіць чаргу агента».
 - Наўмысна **не** перакладаюцца: назвы прадуктаў і кампаній, ID мадэляў,
   тэхнічныя токены (API, URL, JSON, MCP, SSH, cron) і назвы тэмаў афармлення.
 
@@ -144,6 +151,18 @@ if (Test-Path "$env:LOCALAPPDATA\hermes\desktop.json.backup") {
   плюс асобны праход крытыка.
 - `npm run typecheck` — чыста; мэтавыя тэсты (i18n, StatusBar, Gateway,
   Providers, WebPreview) — зялёныя.
+
+## Усё ў адным файле
+
+`be-locale.json` — поўная беларуская лакаль у адным JSON:
+
+- `meta` — версія праграмы, мова, крыніцы, лічбы;
+- `i18n` — 24 прасторы імёнаў, **2063** радкі;
+- `definitions` — **280** вызначэнняў «англійскі радок → беларускі» (тое, што па-за i18n);
+- `hardcoded` — **63** дакладныя правілы замены для захардкожаных радкоў у бандлах.
+
+Сабраны з зыходнікаў: `python3 tools/dump-be-special.py && node tools/collect-be-locale.mjs`
+(скрыпты ў `HermesAgentAnfDesktop/tools/`, выходзіць сюды ж — `be-locale.json`).
 
 ## Ліцэнзія
 
